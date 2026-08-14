@@ -1,0 +1,23 @@
+{
+  "name": "primary",
+  "version": "1.0.0",
+  "description": "SmartRep is an AI-powered fitness trainer web app that uses real-time camera pose detection to count reps, detect form mistakes, give voice feedback, and track workout progress.",
+  "main": "firebase.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hitman264209/SmartRep.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Hitman264209/SmartRep/issues"
+  },
+  "homepage": "https://github.com/Hitman264209/SmartRep#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
